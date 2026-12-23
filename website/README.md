@@ -45,7 +45,7 @@ every route it prerendered (`tools/postbuild.mjs`), so a new prerendered page is
 
 - `src/app/content.ts`: every list on the home page (amp families, block groups, platforms). Keep it in step with the README
   and `docs/07-amp-catalogue.md` and `docs/08-blocks-parity.md`.
-- `src/app/catalog/`: the `/catalog` page's data. `engine.generated.ts` is written by `pnpm catalog` (needs the
+- `src/app/catalog/`: the `/catalog` page's data. `engine.generated.ts` is written by `pnpm run catalog` (needs the
   .NET 11 SDK), which reads the engine's block registry: every block and its types, the drive and wah circuits with
   what each is modelled after, and the Cab block's speakers, microphones and cabinets. Run it after the engine gains a
   block, a type or a model, and commit the result. What each amp is based on is kept by hand in `amp-models.ts` from
