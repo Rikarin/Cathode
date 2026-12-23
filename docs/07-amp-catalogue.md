@@ -172,7 +172,7 @@ built from the documented features and fitted to captures.
 - **Not modelled**: the channel volumes (folded into Master), the gate, the loop, the preamp-bypass ("Defeat") switch,
   the low-gain/high-gain lead option if it is separate from Vintage/Modern, and the line out.
 - **Captures**: the Tone3000 [teaser pack](https://www.tone3000.com/tones/lichtlaerm-audio-prometheus-teaser-pack-100836)
-  (NAM 0.7 "SlimmableContainer" WaveNets, which the pinned NeuralAmpModelerCore v0.6.0 runs at full size). It is
+  (NAM 0.7 "SlimmableContainer" WaveNets, which the pinned NeuralAmpModelerCore v0.6.2 runs at full size). It is
   calibrated at +18 dBu but states no knob settings, so the matched settings are fitted (see the manifest notes).
 - **Match** (fitted knobs; ESR / pre-emphasised ESR / MRSTFT): clean edge 0.047 / 0.125 / 0.73 (before: 0.44 / 0.71 /
   1.81). Lead captures 0.31–0.45 / 0.64–0.81 / 1.14–1.28 (before: 0.43–0.51 / 1.03–1.21 / 1.27–2.32). The lead misses

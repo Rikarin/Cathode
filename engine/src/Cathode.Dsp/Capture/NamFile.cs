@@ -7,12 +7,12 @@ namespace Cathode.Dsp.Capture;
 ///     Server and the editor need it for files the engine host has not loaded.
 /// </summary>
 public static class NamFile {
-    /// <summary>The one slimming method NeuralAmpModelerCore v0.6.0 builds a slimmable WaveNet for.</summary>
+    /// <summary>The one slimming method NeuralAmpModelerCore v0.6.2 builds a slimmable WaveNet for.</summary>
     const string SlimmableMethod = "slice_channels_uniform";
 
     /// <summary>
     ///     Whether the file holds more than one size of its model (NAM A2: Full and Lite), by the rule the core loads
-    ///     it with (NeuralAmpModelerCore v0.6.0): its architecture is <c>SlimmableContainer</c> (NAM/container.cpp), or
+    ///     it with (NeuralAmpModelerCore v0.6.2): its architecture is <c>SlimmableContainer</c> (NAM/container.cpp), or
     ///     it is a <c>WaveNet</c> one of whose layer arrays carries a <c>slimmable</c> object with the method
     ///     <c>slice_channels_uniform</c> (<c>config_is_slimmable_wavenet</c> in NAM/wavenet/model.cpp). False for
     ///     every other file, one that is not JSON included.

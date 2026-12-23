@@ -1,6 +1,6 @@
 # NAM golden renders
 
-These are reference outputs from **NeuralAmpModelerCore v0.6.0's own `render` tool**. Cathode's `cth_nam` wrapper must reproduce them (see `NamAmpBlockTests`).
+These are reference outputs from **NeuralAmpModelerCore v0.6.2's own `render` tool**. Cathode's `cth_nam` wrapper must reproduce them (see `NamAmpBlockTests`).
 
 - `input.wav`: a deterministic, guitar-like DI made by `tools/make_input.py`. It is 0.1 s of silence, then Karplus–Strong plucks (a soft low E, a hard A, a chord, a muted chug) peaking at −6 dBFS, 0.75 s long, mono 24-bit at 48 kHz.
 

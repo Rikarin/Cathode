@@ -4,6 +4,22 @@ Cathode follows [semantic versioning](https://semver.org). From 1.0 on, a preset
 in every later one: the preset format carries a schema version (`schemaVersion`, now 2), and a release that changes
 the format upgrades older presets as it reads them.
 
+## Unreleased
+
+### Changed
+
+- Editor: Angular updated to 22.3.4, Nx to 24.1.1, Electron to 45.8.2, xUI to 3.2.0, Vite to 8.4.5 and
+  @ng-icons to 36.2.1, with the rest of its minor and patch updates.
+- Editor tests: Vitest updated from 4 to 5, Storybook from 10 to 11, Analog's Vitest plugins from 2 to 3,
+  chromatic from 18 to 19 and @electron/fuses from 1 to 2.
+- Website: Angular updated to 22.3.4, @ng-icons/material-icons to 36.2.1, marked to 18.4.2 and wrangler to 4.176.2.
+  css-what and domutils, which @angular/ssr brings in, move to releases without their published advisories.
+- Editor and website: pnpm 12.30.1, which fixes a path traversal in its global virtual store.
+- Engine: NeuralAmpModelerCore updated from v0.6.0 to v0.6.2; the golden renders are bit-identical.
+- Engine: .NET SDK 11.0.101, Microsoft.AspNetCore.OpenApi and Microsoft.AspNetCore.Mvc.Testing 11.0.1, CsCheck 5.0.2
+  and xunit.v3 4.0.4.
+- CI: actions/setup-node 7.2.0 and github/codeql-action/upload-sarif 4.39.7.
+
 ## 1.0.0-rc.8 — 2026-11-18
 
 The fixes below came out of a sweep of the amps' phase-inverter tails (#575 to #590) and of bug hunts in the

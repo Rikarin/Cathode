@@ -9,7 +9,7 @@ The .NET 11 audio engine. The design is described in [docs/02-architecture.md](.
 | `src/Cathode.Audio` | WAV I/O, offline renderer, null (device-less, real-time paced) backend, native device sessions, latency probe |
 | `src/Cathode.Dsp.Native` | Blocks backed by native code: `NamAmpBlock`, the capture amp with Neural Amp Modeler models ([ADR-0003](../docs/adr/0003-nam-hosting.md)) as well as AIDA-X ones |
 | `native/cth_audio` | C shim: CoreAudio HAL IOProc (macOS), WASAPI and ASIO (Windows; ASIO through Steinberg's SDK, fetched by the build), ALSA `hw:` and JACK (Linux; needs `libasound2-dev` to build), with CoreMIDI, WinMM and ALSA sequencer MIDI, and an FTZ/DAZ helper |
-| `native/cth_nam` | C ABI over NeuralAmpModelerCore v0.6.0 (pinned and fetched by CMake) |
+| `native/cth_nam` | C ABI over NeuralAmpModelerCore v0.6.2 (pinned and fetched by CMake) |
 | `src/Cathode.Host` | NativeAOT engine executable: `--serve` for the Server, plus diagnostics (`--self-test`, `--audio-test`, …) |
 | `src/Cathode.Contracts` | Preset schema and API DTOs (no dependencies) |
 | `src/Cathode.Ipc` | Server↔Host protocol: the messages and the grid as sent to the host (JSON), length-prefixed over a Unix domain socket (no dependencies) |

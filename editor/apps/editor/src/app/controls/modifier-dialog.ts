@@ -24,7 +24,7 @@ import { XuiDialogImports } from '@xui/dialog';
 import { XuiEChartImports } from '@xui/echarts';
 import { XuiSegmentedControlImports } from '@xui/segmented-control';
 import { XuiSelectImports } from '@xui/select';
-import type { EChartsOption } from 'echarts';
+import type { EChartsOption, LineSeriesOption } from 'echarts';
 import { LiveStore } from '../state/live.store';
 
 const SourceNames: Record<string, string> = {
@@ -482,6 +482,26 @@ export class ModifierDialog {
     const theme = themeColors();
     const label = { color: theme.label, fontSize: 10 };
     const grid = { lineStyle: { color: theme.line } };
+    const curve: LineSeriesOption = {
+      type: 'line',
+      showSymbol: false,
+      data: points,
+      lineStyle: { color: theme.accent, width: 2 },
+      itemStyle: { color: theme.accent },
+      areaStyle: { color: theme.accent, opacity: 0.12 },
+      // The engage threshold: the block is off on one side of it.
+      ...(this.engage()
+        ? {
+            markLine: {
+              silent: true,
+              symbol: 'none',
+              label: { formatter: 'threshold', position: 'insideEndTop', ...label },
+              lineStyle: { type: 'dashed', color: theme.label },
+              data: [{ yAxis: this.threshold() }]
+            }
+          }
+        : {})
+    };
     return {
       backgroundColor: 'transparent',
       grid: { left: 60, right: 14, top: 12, bottom: 22 },
@@ -503,28 +523,7 @@ export class ModifierDialog {
         axisTick: { show: false },
         splitLine: grid
       },
-      series: [
-        {
-          type: 'line',
-          showSymbol: false,
-          data: points,
-          lineStyle: { color: theme.accent, width: 2 },
-          itemStyle: { color: theme.accent },
-          areaStyle: { color: theme.accent, opacity: 0.12 },
-          // The engage threshold: the block is off on one side of it.
-          ...(this.engage()
-            ? {
-                markLine: {
-                  silent: true,
-                  symbol: 'none',
-                  label: { formatter: 'threshold', position: 'insideEndTop', ...label },
-                  lineStyle: { type: 'dashed', color: theme.label },
-                  data: [{ yAxis: this.threshold() }]
-                }
-              }
-            : {})
-        }
-      ]
+      series: [curve]
     };
   });
 

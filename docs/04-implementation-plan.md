@@ -123,7 +123,7 @@ Ordered by value to a guitarist:
 ## Phase 4: editor MVP (6–8 weeks, in parallel with P3) — *done except the usability check with a guitarist*
 
 - [x] Nx workspace (`editor/`, pnpm, Nx 24):
-  - `apps/desktop` (Electron 45) and `apps/editor` (Angular 22.2, zoneless, signals, Tailwind 4, xUI 3).
+  - `apps/desktop` (Electron 45) and `apps/editor` (Angular 22.3, zoneless, signals, Tailwind 4, xUI 3).
   - xUI is consumed as published packages, following its own skill: barrels, variant inputs, semantic tokens only.
 - [x] **Generated `api-client`** (`openapi-typescript` + `openapi-fetch`, from the committed `openapi.json`; CI fails on drift).
   - The Server now marks non-nullable properties required and serialises numbers strictly, so the generated types are exact.

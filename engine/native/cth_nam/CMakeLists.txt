@@ -5,7 +5,7 @@ include(FetchContent)
 # Pinned: bump deliberately and regenerate the golden renders in engine/tests/assets/nam (see README there).
 FetchContent_Declare(nam_core
   GIT_REPOSITORY https://github.com/sdatkinson/NeuralAmpModelerCore.git
-  GIT_TAG 0b3d3c97b0859a3a8c92a8628c4dd89a25eb5842 # v0.6.0
+  GIT_TAG c52bc01c510fefeb466b674a6f4441719f690177 # v0.6.2
   GIT_SUBMODULES "Dependencies/eigen"
   SOURCE_SUBDIR _cathode_does_not_use_upstream_cmake)
 FetchContent_MakeAvailable(nam_core)

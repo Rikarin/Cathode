@@ -14,7 +14,7 @@ packaging scripts fill it: `editor/apps/desktop/scripts/publish-engine.mjs` and 
 
 | Component | Used in | Version | Licence used | Source | Licence text |
 |---|---|---|---|---|---|
-| NeuralAmpModelerCore | `cth_nam` | v0.6.0 (pinned commit in `engine/native/cth_nam/CMakeLists.txt`) | MIT | https://github.com/sdatkinson/NeuralAmpModelerCore | `licenses/native/NeuralAmpModelerCore-LICENSE.txt` |
+| NeuralAmpModelerCore | `cth_nam` | v0.6.2 (pinned commit in `engine/native/cth_nam/CMakeLists.txt`) | MIT | https://github.com/sdatkinson/NeuralAmpModelerCore | `licenses/native/NeuralAmpModelerCore-LICENSE.txt` |
 | Eigen (NeuralAmpModelerCore's submodule) | `cth_nam` | as pinned by NeuralAmpModelerCore | MPL-2.0 | https://gitlab.com/libeigen/eigen | `licenses/native/eigen/` |
 | nlohmann/json (bundled with NeuralAmpModelerCore) | `cth_nam` | as bundled | MIT, Copyright (c) 2013-2025 Niels Lohmann | https://github.com/nlohmann/json | [MIT License](#mit-license) below |
 | Steinberg ASIO SDK | `cth_audio` on Windows (the ASIO backend; headers only) | 2.3.4 (2025-10-15, pinned by URL and SHA-256 in `engine/native/cth_audio/CMakeLists.txt`) | **GPLv3**, one of the SDK's two licences | https://www.steinberg.net/asiosdk | `licenses/LICENSE.txt` (the same GPLv3 text) |
