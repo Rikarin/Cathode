@@ -7,7 +7,7 @@
     "dist": "nx run desktop:package"
   },
   "dependencies": {
-    "@angular/cdk": "~22.3.4",
+    "@angular/cdk": "~22.3.5",
     "@angular/common": "~22.3.4",
     "@angular/compiler": "~22.3.4",
     "@angular/core": "~22.3.4",
@@ -90,7 +90,7 @@
     "@vitest/browser-playwright": "^5.1.2",
     "@vitest/coverage-v8": "^5.1.2",
     "@vitest/ui": "^5.1.2",
-    "angular-eslint": "^22.8.0",
+    "angular-eslint": "^22.9.0",
     "chromatic": "^19.0.3",
     "electron": "^45.8.2",
     "electron-builder": "^26.18.0",
